@@ -6,46 +6,42 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <link href="style.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600" rel="stylesheet">
-  <script src="https://code.jquery.com/jquery-3.2.1.min.js" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
-    crossorigin="anonymous"></script>
-  <script src="js/styleguide.js"></script>
   <title>Auto Data Direct, Inc. Style Guide</title>
 </head>
 
-<body>
+<body class="overflow-x-hidden">
   <div class="container-fluid">
-    <div class="row bg-gray-300">
-      <div class="col">
-        <img src="img/logo-add.png" alt="Auto Data Direct, Inc." class="logo" />
-      </div>
-      <div class="col">
-        <h1 class="guide-title anim-text-flow">Style Guide</h1>
+    <div class="row bg-gray-200">
+      <div class="col p-1 border-bottom shadow-sm">
+        <img src="img/logo-add.png" alt="Auto Data Direct, Inc." width=250>
       </div>
     </div>
-
     <div class="row">
-      <div class="col-2 bg-gray-100 column-border">
-        <div class="menu">
-          <div class="text-center">
-            <strong>Main Menu</strong>
-          </div>
-          <ul id="menu"></ul>
-        </div>
+      <div class="col-2 gx-0">
+        <nav class="nav nav-pills nav-fill d-flex flex-column bg-gray-100 sticky-top vh-100 border-end">
+          <a class="nav-link flex-grow-0 text-start" href='index.html'>Introduction</a>
+          <a class="nav-link flex-grow-0 text-start" href='colors.html'>Color Palette</a>
+          <a class="nav-link flex-grow-0 text-start" href='fonts.html'>Fonts and Headers</a>
+          <a class="nav-link flex-grow-0 text-start active" href='formcontrols.html'>Form Controls</a>
+        </nav>
       </div>
-      <div class="col-10 page-content">
-        <!-- CONTENT AREA -->
+      <div class="col-10 pt-2">
         <div class="container pb-5">
-          <h2 class="h2 uiguideTitle">Form Controls</h2>
-          <p>Examples and usage guidelines for form control styles, layout options, and custom components for creating a wide
+          <h2 class="text-primary">Form Controls</h2>
+          <p>Examples and usage guidelines for form control styles, layout options, and custom components for creating a
+            wide
             variety of forms.</p>
 
-          <h3 class="underline">Input types</h3>
+          <h3 class="text-primary">Input types</h3>
           <p>Be sure to use an appropriate
             <code>type</code> attribute on all inputs (e.g., for
             <code>email</code> address or
-            <code>number</code> for numerical information) to take advantage of newer input controls like email verification, number
-            selection, and more.</p>
-          <p>Here’s a quick example to demonstrate Bootstrap’s form styles. Keep reading for documentation on required classes,
+            <code>number</code> for numerical information) to take advantage of newer input controls like email
+            verification, number
+            selection, and more.
+          </p>
+          <p>Here’s a quick example to demonstrate Bootstrap’s form styles. Keep reading for documentation on required
+            classes,
             form layout, and more.</p>
           <div class="row">
             <form>
@@ -58,14 +54,17 @@
 
                 <div class="my-3">
                   <label for="sampleinputError">Sample Input With Error</label>
-                  <input type="text" class="form-control is-invalid" id="sampleinputError" aria-describedby="sampleInput">
+                  <input type="text" class="form-control is-invalid" id="sampleinputError"
+                    aria-describedby="sampleInput">
                   <div class="invalid-feedback">Required</div>
                 </div>
 
                 <div class="my-3">
                   <label for="exampleInputEmail1">Email address</label>
-                  <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="me@example.com">
-                  <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+                  <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                    placeholder="me@example.com">
+                  <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone
+                    else.</small>
                 </div>
 
                 <div class="my-3">
@@ -108,33 +107,30 @@
               </div>
             </form>
           </div>
-          <div class="row my-3">
-            <div class="col-12">
-              <button type="button" class="btn btn-primary">Primary Button</button>
-              <button type="button" class="btn btn-primary" disabled>Primary Disabled</button>
-              <button type="button" class="btn btn-secondary">Secondary Button</button>
-              <button type="button" class="btn btn-secondary" disabled>Secondary Disabled</button>
-              <button type="button" class="btn btn-light">Light Button</button>
-              <button type="button" class="btn btn-light" disabled>Light Disabled</button>
-              <br>
-              <br>
-              <button type="button" class="btn btn-outline-primary">Primary Button</button>
-              <button type="button" class="btn btn-outline-primary" disabled>Primary Disabled</button>
-              <button type="button" class="btn btn-outline-secondary">Secondary Button</button>
-              <button type="button" class="btn btn-outline-secondary" disabled>Secondary Disabled</button>
-              <button type="button" class="btn btn-outline-light">Light Button</button>
-              <button type="button" class="btn btn-outline-light" disabled>Light Disabled</button>
-            </div>
-            <div class="col-12 mt-4">
-              <div class="btn-group" role="group" aria-label="Basic example">
-                <button type="button" class="btn btn-secondary">Left</button>
-                <button type="button" class="btn btn-secondary">Middle</button>
-                <button type="button" class="btn btn-secondary">Right</button>
-              </div>
+          <div>
+            <button type="button" class="btn btn-primary">Primary Button</button>
+            <button type="button" class="btn btn-primary" disabled>Primary Disabled</button>
+            <button type="button" class="btn btn-secondary">Secondary Button</button>
+            <button type="button" class="btn btn-secondary" disabled>Secondary Disabled</button>
+            <button type="button" class="btn btn-light">Light Button</button>
+            <button type="button" class="btn btn-light" disabled>Light Disabled</button>
+            <br>
+            <br>
+            <button type="button" class="btn btn-outline-primary">Primary Button</button>
+            <button type="button" class="btn btn-outline-primary" disabled>Primary Disabled</button>
+            <button type="button" class="btn btn-outline-secondary">Secondary Button</button>
+            <button type="button" class="btn btn-outline-secondary" disabled>Secondary Disabled</button>
+            <button type="button" class="btn btn-outline-light">Light Button</button>
+            <button type="button" class="btn btn-outline-light" disabled>Light Disabled</button>
+          </div>
+          <div class="mt-4">
+            <div class="btn-group" role="group" aria-label="Basic example">
+              <button type="button" class="btn btn-secondary">Left</button>
+              <button type="button" class="btn btn-secondary">Middle</button>
+              <button type="button" class="btn btn-secondary">Right</button>
             </div>
           </div>
         </div>
-        <!-- END CONTENT AREA -->
       </div>
     </div>
   </div>
